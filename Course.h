@@ -1,17 +1,18 @@
 #pragma once
 #include "Student.h"
 #include <vector>
+#include <string>
 
 class Course {
 private:
 	std::vector<Student> roster;
 public:
-	Course();
+	Course(std::vector <Student>);
 	~Course();
 	void AddStudent(Student);
 	int CourseSize();
-	void DropStudent();
+	void DropStudent(std::string);
 	Student FindStudentHighestGPA();
-	std::vector<Student> PrintRoster();
+	void PrintRoster();
 	std::vector<Student> GetDeansList();
 };

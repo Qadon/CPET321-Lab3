@@ -1,2 +1,7 @@
-﻿  Student.cpp
-  Lab3.vcxproj -> E:\CPET_321\labs\lab_3\Lab3\x64\Debug\Lab3.exe
+﻿  main.cpp
+C:\Users\quinn\Documents\c++shid\lab_3\Lab3\main.cpp(6,2): error C3861: 'test_step_1': identifier not found
+C:\Users\quinn\Documents\c++shid\lab_3\Lab3\main.cpp(7,2): error C3861: 'test_step_2': identifier not found
+C:\Users\quinn\Documents\c++shid\lab_3\Lab3\main.cpp(8,2): error C3861: 'test_step_3': identifier not found
+C:\Users\quinn\Documents\c++shid\lab_3\Lab3\main.cpp(9,2): error C3861: 'test_step_4': identifier not found
+C:\Users\quinn\Documents\c++shid\lab_3\Lab3\main.cpp(10,2): error C3861: 'test_step_5': identifier not found
+C:\Users\quinn\Documents\c++shid\lab_3\Lab3\main.cpp(11,2): error C3861: 'test_step_6': identifier not found
